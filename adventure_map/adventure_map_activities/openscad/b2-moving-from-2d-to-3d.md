@@ -1,7 +1,7 @@
 ---
 title: "Activity B.2. Moving from 2D to 3D"
 description: "Tactile Art & Design Adventures by the Center for Assistive Technology Training Northwest, WSSB"
-order: 10
+order: 7
 nav_title: "Moving from 2D to 3D"
 index_title: "Moving from 2D to 3D"
 section_code: "B"
@@ -9,7 +9,7 @@ section: "Programming in OpenSCAD — Section B"
 ---
 # Activity B.2. Moving from 2D to 3D
 
-[Download this activity](../../../pdf/adventure_map/adventure_map_activities/advanced/8_advanced.pdf)
+[Download this activity](../../../pdf/adventure_map/adventure_map_activities/openscad/b2-moving-from-2d-to-3d.pdf)
 
 Everything we have seen so far has been aimed at two dimensions, creating an output in SVG format for a 2D tactile drawing. Now, we will move on to 3D objects for a 3D printer. OpenSCAD has 3D shapes that correspond to the 2D one (for example, sphere versus circle) and we will get to those in the next Activity. The easiest transformation is to just extrude the shape into the third dimension.
 
@@ -83,4 +83,4 @@ rotate_extrude(angle = 270) translate([25, 0, 0]) circle(20);
 
 ---
 
-**Previous:** [Activity B.1: Adding & Subtracting](7_advanced.md) · **Next:** [Activity B.3: True 3D Models](9_advanced.md) · **Back to:** [Adventure Map](../../04_ADVENTURE_MAP.md) · [Download all TADA PDFs](../../../pdf/TADA-all-PDFs.zip)
+**Previous:** [Activity B.1: Adding & Subtracting](b1-adding-and-subtracting-objects.md) · **Next:** [Activity B.3: True 3D Models](b3-true-3d-models.md) · **Back to:** [Adventure Map](../../04_ADVENTURE_MAP.md) · [Download all TADA PDFs](../../../pdf/TADA-all-PDFs.zip)

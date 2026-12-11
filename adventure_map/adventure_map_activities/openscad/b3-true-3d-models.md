@@ -1,7 +1,7 @@
 ---
 title: "Activity B.3. True 3D models"
 description: "Tactile Art & Design Adventures by the Center for Assistive Technology Training Northwest, WSSB"
-order: 11
+order: 8
 nav_title: "True 3D Models"
 index_title: "True 3D Models"
 section_code: "B"
@@ -11,7 +11,7 @@ next_override_path: "../../../dev/embeds/resources_page/3D_PRINTABLE_STEM_RESOUR
 ---
 # Activity B.3. True 3D models
 
-[Download this activity](../../../pdf/adventure_map/adventure_map_activities/advanced/9_advanced.pdf)
+[Download this activity](../../../pdf/adventure_map/adventure_map_activities/openscad/b3-true-3d-models.pdf)
 
 In addition to the 2D basic shapes we saw back in Activity A, OpenSCAD has 3D primitives like cube and cylinder that work similarly, but are of course three-dimensional. The basic 3D shapes are the cube, cylinder, sphere, and polyhedron. Each one is pretty similar to the related two-dimensional shape.
 
@@ -171,4 +171,4 @@ Programming of any sort is not easy. OpenSCAD is a little quirky relative to som
 
 ---
 
-**Previous:** [Activity B.2: Moving from 2D to 3D](8_advanced.md) · **Next:** [Section C: 3D Printable STEM Models](../../../dev/embeds/resources_page/3D_PRINTABLE_STEM_RESOURCES.md) · **Back to:** [Adventure Map](../../04_ADVENTURE_MAP.md) · [Download all TADA PDFs](../../../pdf/TADA-all-PDFs.zip)
+**Previous:** [Activity B.2: Moving from 2D to 3D](b2-moving-from-2d-to-3d.md) · **Next:** [Section C: 3D Printable STEM Models](../../../dev/embeds/resources_page/3D_PRINTABLE_STEM_RESOURCES.md) · **Back to:** [Adventure Map](../../04_ADVENTURE_MAP.md) · [Download all TADA PDFs](../../../pdf/TADA-all-PDFs.zip)

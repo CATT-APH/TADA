@@ -1,7 +1,7 @@
 ---
 title: "Activity A.1. Create a Square in OpenSCAD"
 description: "Tactile Art & Design Adventures by the Center for Assistive Technology Training Northwest, WSSB"
-order: 6
+order: 3
 nav_title: "Create a Square"
 index_title: "Create a Square in OpenSCAD"
 section_code: "A"
@@ -9,7 +9,7 @@ section: "Section A: Making 2D Shapes in OpenSCAD"
 ---
 # Activity A.1. Create a Square in OpenSCAD
 
-[Download this activity](../../../pdf/adventure_map/adventure_map_activities/advanced/4_advanced.pdf)
+[Download this activity](../../../pdf/adventure_map/adventure_map_activities/openscad/a1-create-a-square.pdf)
 
 This activity creates a square 25 mm (about an inch) on a side. All the activities here assume that OpenSCAD is open and working, and that you have launched it with the usual graphical user interface.
 
@@ -57,4 +57,4 @@ Existing SVG files can be imported into OpenSCAD, as described on the [OpenSCAD 
 
 ---
 
-**Previous:** [Section A: Making 2D Shapes](2DIntro.md) · **Next:** [Activity A.2: Basic Shapes](5_advanced.md) · **Back to:** [Adventure Map](../../04_ADVENTURE_MAP.md) · [Download all TADA PDFs](../../../pdf/TADA-all-PDFs.zip)
+**Previous:** [Section A: Making 2D Shapes](section-a-making-2d-shapes.md) · **Next:** [Activity A.2: Basic Shapes](a2-basic-shapes.md) · **Back to:** [Adventure Map](../../04_ADVENTURE_MAP.md) · [Download all TADA PDFs](../../../pdf/TADA-all-PDFs.zip)

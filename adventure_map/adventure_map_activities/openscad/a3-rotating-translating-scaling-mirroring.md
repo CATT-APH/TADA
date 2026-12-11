@@ -1,7 +1,7 @@
 ---
 title: "Activity A.3. Rotating, Translating, Scaling and Mirroring Shapes"
 description: "Tactile Art & Design Adventures by the Center for Assistive Technology Training Northwest, WSSB"
-order: 8
+order: 5
 nav_title: "Rotating, Translating, Scaling"
 index_title: "Rotating, Translating, Scaling and Mirroring Shapes"
 section_code: "A"
@@ -9,7 +9,7 @@ section: "Section A: Making 2D Shapes in OpenSCAD"
 ---
 # Activity A.3. Rotating, Translating, Scaling and Mirroring Shapes
 
-[Download this activity](../../../pdf/adventure_map/adventure_map_activities/advanced/6_advanced.pdf)
+[Download this activity](../../../pdf/adventure_map/adventure_map_activities/openscad/a3-rotating-translating-scaling-mirroring.pdf)
 
 The real power of OpenSCAD is not in creating individual shapes one at a time. Instead you can create complex drawings with as much structure as you like. Each of the individual shapes we have talked about in Activities 1 and 2 can be altered by using additional OpenSCAD functionality to modify them. In the Programming in OpenSCAD section we get into the ways to combine shapes.
 
@@ -169,4 +169,4 @@ Have students act out a "rotation", "translation" or "mirroring" with physical o
 
 ---
 
-**Previous:** [Activity A.2: Basic Shapes](5_advanced.md) · **Next:** [Activity B.1: Adding & Subtracting](7_advanced.md) · **Back to:** [Adventure Map](../../04_ADVENTURE_MAP.md) · [Download all TADA PDFs](../../../pdf/TADA-all-PDFs.zip)
+**Previous:** [Activity A.2: Basic Shapes](a2-basic-shapes.md) · **Next:** [Activity B.1: Adding & Subtracting](b1-adding-and-subtracting-objects.md) · **Back to:** [Adventure Map](../../04_ADVENTURE_MAP.md) · [Download all TADA PDFs](../../../pdf/TADA-all-PDFs.zip)

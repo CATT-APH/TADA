@@ -1,7 +1,7 @@
 ---
 title: "Activity A.2. Basic Shapes in OpenSCAD"
 description: "Tactile Art & Design Adventures by the Center for Assistive Technology Training Northwest, WSSB"
-order: 7
+order: 4
 nav_title: "Basic Shapes"
 index_title: "Basic Shapes in OpenSCAD"
 section_code: "A"
@@ -9,7 +9,7 @@ section: "Section A: Making 2D Shapes in OpenSCAD"
 ---
 # Activity A.2. Basic Shapes in OpenSCAD
 
-[Download this activity](../../../pdf/adventure_map/adventure_map_activities/advanced/5_advanced.pdf)
+[Download this activity](../../../pdf/adventure_map/adventure_map_activities/openscad/a2-basic-shapes.pdf)
 
 Now that we have tried out the workflow for creating a square, we can try out other built-in 2D shapes as well as adding, subtracting or intersecting two or more shapes. We used a square the most straightforward way, by just specifying a side. OpenSCAD also lets you create "squares" (rectangles, really) with sides that are different lengths. You can also create circles, and general polygons.
 
@@ -96,4 +96,4 @@ This polygon can be as complex as we want. By default the first and last points 
 
 ---
 
-**Previous:** [Activity A.1: Create a Square](4_advanced.md) · **Next:** [Activity A.3: Rotating, Translating, Scaling](6_advanced.md) · **Back to:** [Adventure Map](../../04_ADVENTURE_MAP.md) · [Download all TADA PDFs](../../../pdf/TADA-all-PDFs.zip)
+**Previous:** [Activity A.1: Create a Square](a1-create-a-square.md) · **Next:** [Activity A.3: Rotating, Translating, Scaling](a3-rotating-translating-scaling-mirroring.md) · **Back to:** [Adventure Map](../../04_ADVENTURE_MAP.md) · [Download all TADA PDFs](../../../pdf/TADA-all-PDFs.zip)

@@ -1,7 +1,7 @@
 ---
 title: "Section A: Making 2D Shapes in OpenSCAD"
 description: "Tactile Art & Design Adventures by the Center for Assistive Technology Training Northwest, WSSB"
-order: 5
+order: 2
 nav_title: "Section A: Making 2D Shapes"
 kind: "page"
 section_code: "A"
@@ -9,7 +9,7 @@ section: "Section A: Making 2D Shapes in OpenSCAD"
 ---
 # Section A: Making 2D Shapes in OpenSCAD
 
-[Download this activity](../../../pdf/adventure_map/adventure_map_activities/advanced/2DIntro.pdf)
+[Download this activity](../../../pdf/adventure_map/adventure_map_activities/openscad/section-a-making-2d-shapes.pdf)
 
 These activities show you how to use the OpenSCAD program to create 2D shapes and directly export them as an SVG. OpenSCAD is an open-source, free computer-aided design (CAD) program. It can create 2D shapes in SVG or DXF format (laser/vinyl cutters and embossers), and 3D shapes for 3D printing. This activity focuses on very basic activities. The activities in the "Programming in OpenSCAD" section discuss OpenSCAD and its features in more depth. We also provide links to more resources about coding in general there.
 
@@ -44,4 +44,4 @@ Teachers who can use a visual interface might find it easier to create models in
 
 ---
 
-**Previous:** [2D to 3D Overview](2D3DOverview.md) · **Next:** [Activity A.1: Create a Square](4_advanced.md) · **Back to:** [Adventure Map](../../04_ADVENTURE_MAP.md) · [Download all TADA PDFs](../../../pdf/TADA-all-PDFs.zip)
+**Previous:** [2D to 3D Overview](2d-3d-tactile-math-overview.md) · **Next:** [Activity A.1: Create a Square](a1-create-a-square.md) · **Back to:** [Adventure Map](../../04_ADVENTURE_MAP.md) · [Download all TADA PDFs](../../../pdf/TADA-all-PDFs.zip)

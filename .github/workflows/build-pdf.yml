@@ -86,9 +86,10 @@ jobs:
           import fm
 
           BASE = "adventure_map/adventure_map_activities"
-          TIERS = ["beginner", "intermediate", "advanced"]
-
           import glob, os
+          # Every folder under adventure_map_activities gets its own bundle, so a
+          # new folder (like openscad/) needs no edit here.
+          TIERS = sorted(d for d in os.listdir(BASE) if os.path.isdir(os.path.join(BASE, d)))
           for tier in TIERS:
               items = []
               for src in sorted(glob.glob(f"{BASE}/{tier}/*.md")):

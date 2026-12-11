@@ -27,7 +27,9 @@ sys.path.insert(0, os.path.dirname(__file__))
 import fm  # noqa: E402
 
 ROOT = os.path.join(os.path.dirname(__file__), "..", "..", "adventure_map", "adventure_map_activities")
-TIERS = ["beginner", "intermediate", "advanced"]
+# Every folder under adventure_map_activities is a tier. New folders (like openscad/)
+# are picked up automatically, so adding one never needs an edit here.
+TIERS = sorted(d for d in os.listdir(ROOT) if os.path.isdir(os.path.join(ROOT, d)))
 DOWNLOAD_LINK = "[Download all TADA PDFs](../../../pdf/TADA-all-PDFs.zip)"
 BACK_LINK = "**Back to:** [Adventure Map](../../04_ADVENTURE_MAP.md)"
 

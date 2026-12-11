@@ -37,6 +37,8 @@ adventure_map/adventure_map_activities/
 └─ advanced/        →  10_advanced.md, ...
 ```
 
+The OpenSCAD lessons live in their own `openscad/` folder, named by lesson title, and use the same header fields as Advanced. Any new folder under `adventure_map_activities/` is picked up by the PDF bundles and navigation automatically; to list it on the Adventure Map, add a pair of `<!-- AUTO-GENERATED:foldername -->` and `<!-- END AUTO-GENERATED:foldername -->` markers where it should appear.
+
 Use the next open number in your category. (For advanced, the file number only has to be unused; the activity's position and label like "Activity B.4" are worked out automatically from its header, not from the file name.)
 
 ## 3. Add the frontmatter block

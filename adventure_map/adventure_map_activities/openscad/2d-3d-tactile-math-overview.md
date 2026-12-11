@@ -1,14 +1,16 @@
 ---
 title: "Creating 2D and 3D Tactile Math - Overview"
 description: "Tactile Art & Design Adventures by the Center for Assistive Technology Training Northwest, WSSB"
-order: 4
+order: 1
 nav_title: "2D to 3D Overview"
+prev_override_title: "Activity 3: Iterating on SVG Drawings & Beyond"
+prev_override_path: "../advanced/3_advanced.md"
 kind: "page"
 section: "Moving from 2D to 3D design"
 ---
 # Creating 2D and 3D Tactile Math - Overview
 
-[Download this activity](../../../pdf/adventure_map/adventure_map_activities/advanced/2D3DOverview.pdf)
+[Download this activity](../../../pdf/adventure_map/adventure_map_activities/openscad/2d-3d-tactile-math-overview.pdf)
 
 *© 2025 Joan Horvath and Rich Cameron, [Nonscriptum LLC](http://nonscriptum.com) May 7, 2025*
 *Released under a [Creative Commons CC-BY International 4.0 License](https://creativecommons.org/licenses/by/4.0/deed.en). You may freely share and adapt as long as you keep this notice and attribution to the authors. Supported by a grant from the Northwest Center for Technology Training (CATT-NW) at Washington State School for the Blind.*
@@ -69,4 +71,4 @@ There are some efforts in the community (like [3D Make](https://github.com/tdeck
 
 ---
 
-**Previous:** [Activity 3: Iterating on SVG Drawings & Beyond](3_advanced.md) · **Next:** [Section A: Making 2D Shapes](2DIntro.md) · **Back to:** [Adventure Map](../../04_ADVENTURE_MAP.md) · [Download all TADA PDFs](../../../pdf/TADA-all-PDFs.zip)
+**Previous:** [Activity 3: Iterating on SVG Drawings & Beyond](../advanced/3_advanced.md) · **Next:** [Section A: Making 2D Shapes](section-a-making-2d-shapes.md) · **Back to:** [Adventure Map](../../04_ADVENTURE_MAP.md) · [Download all TADA PDFs](../../../pdf/TADA-all-PDFs.zip)
