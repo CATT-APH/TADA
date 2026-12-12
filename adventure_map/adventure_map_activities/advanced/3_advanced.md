@@ -108,4 +108,4 @@ Thank you so much for exploring with us!
 
 ---
 
-**Next:** [2D to 3D Overview](../../../openscad/2d-3d-tactile-math-overview.md) · **Back to:** [Adventure Map](../../04_ADVENTURE_MAP.md) · [Download all TADA PDFs](../../../pdf/TADA-all-PDFs.zip)
+**Previous:** [Activity 2: Digitizing Drawings with SVG Code](2_advanced.md) · **Next:** [2D to 3D Overview](../../../openscad/2d-3d-tactile-math-overview.md) · **Back to:** [Adventure Map](../../04_ADVENTURE_MAP.md) · [Download all TADA PDFs](../../../pdf/TADA-all-PDFs.zip)
