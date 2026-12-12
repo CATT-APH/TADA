@@ -4,13 +4,13 @@ description: "Tactile Art & Design Adventures by the Center for Assistive Techno
 order: 1
 nav_title: "2D to 3D Overview"
 prev_override_title: "Activity 3: Iterating on SVG Drawings & Beyond"
-prev_override_path: "../advanced/3_advanced.md"
+prev_override_path: "../adventure_map/adventure_map_activities/advanced/3_advanced.md"
 kind: "page"
 section: "Moving from 2D to 3D design"
 ---
 # Creating 2D and 3D Tactile Math - Overview
 
-[Download this activity](../../../pdf/adventure_map/adventure_map_activities/openscad/2d-3d-tactile-math-overview.pdf)
+[Download this activity](../pdf/openscad/2d-3d-tactile-math-overview.pdf)
 
 *© 2025 Joan Horvath and Rich Cameron, [Nonscriptum LLC](http://nonscriptum.com) May 7, 2025*
 *Released under a [Creative Commons CC-BY International 4.0 License](https://creativecommons.org/licenses/by/4.0/deed.en). You may freely share and adapt as long as you keep this notice and attribution to the authors. Supported by a grant from the Northwest Center for Technology Training (CATT-NW) at Washington State School for the Blind.*
@@ -34,7 +34,7 @@ OpenSCAD is a good tool to draw precise shapes and show relationships among diff
 
 ### Graphics in this Guide
 
-We have a [folder of 2D Graphics in SVG format](https://drive.google.com/drive/folders/1maTKpTq4_aMJYr_7CuFTkt3jby-zGjrA?usp=sharing) that are created in these activities, for readers who want tactile versions. For that reason we have not included any screenshots and have kept code samples as just indented plaintext for maximum accessibility. We note the .svg filename for each of the line graphics in this guide.
+We have a [folder of 2D Graphics in SVG format](svg/) (also included in the [OpenSCAD zip](OpenSCAD.zip)) that are created in these activities, for readers who want tactile versions. For that reason we have not included any screenshots and have kept code samples as just indented plaintext for maximum accessibility. We note the .svg filename for each of the line graphics in this guide.
 
 Rather than alt text, which in most cases will be redundant with the name of the simple 2D graphic, we have a short descriptive title (in italics) for each inline figure in this document and note the name of the corresponding svg for a tactile version.
 We assume that the reader is familiar with making tactile diagrams from svg files.
@@ -71,4 +71,4 @@ There are some efforts in the community (like [3D Make](https://github.com/tdeck
 
 ---
 
-**Previous:** [Activity 3: Iterating on SVG Drawings & Beyond](../advanced/3_advanced.md) · **Next:** [Section A: Making 2D Shapes](section-a-making-2d-shapes.md) · **Back to:** [Adventure Map](../../04_ADVENTURE_MAP.md) · [Download all TADA PDFs](../../../pdf/TADA-all-PDFs.zip)
+**Previous:** [Activity 3: Iterating on SVG Drawings & Beyond](../adventure_map/adventure_map_activities/advanced/3_advanced.md) · **Next:** [Section A: Making 2D Shapes](section-a-making-2d-shapes.md) · **Back to:** [OpenSCAD home](README.md) · [Download the OpenSCAD zip](OpenSCAD.zip)

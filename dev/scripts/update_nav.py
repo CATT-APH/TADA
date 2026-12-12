@@ -33,17 +33,27 @@ TIERS = sorted(d for d in os.listdir(ROOT) if os.path.isdir(os.path.join(ROOT, d
 DOWNLOAD_LINK = "[Download all TADA PDFs](../../../pdf/TADA-all-PDFs.zip)"
 BACK_LINK = "**Back to:** [Adventure Map](../../04_ADVENTURE_MAP.md)"
 
+# OpenSCAD lives at the top level (openscad/), outside the Adventure Map, so it has
+# its own folder, its own "Back to" link and its own zip download.
+OPENSCAD_DIR = os.path.join(os.path.dirname(__file__), "..", "..", "openscad")
+OPENSCAD_BACK = "**Back to:** [OpenSCAD home](README.md)"
+OPENSCAD_DOWNLOAD = "[Download the OpenSCAD zip](OpenSCAD.zip)"
+
+# (folder, back link, download link) for every group of ordered pages.
+GROUPS = [(os.path.join(ROOT, t), BACK_LINK, DOWNLOAD_LINK) for t in TIERS]
+GROUPS.append((OPENSCAD_DIR, OPENSCAD_BACK, OPENSCAD_DOWNLOAD))
+
 FOOTER_DIVIDER = "\n---\n\n"
 
 
-def build_footer(prev, nxt):
+def build_footer(prev, nxt, back=BACK_LINK, download=DOWNLOAD_LINK):
     parts = []
     if prev:
         parts.append(f"**Previous:** [{prev[0]}]({prev[1]})")
     if nxt:
         parts.append(f"**Next:** [{nxt[0]}]({nxt[1]})")
-    parts.append(BACK_LINK)
-    parts.append(DOWNLOAD_LINK)
+    parts.append(back)
+    parts.append(download)
     return " · ".join(parts) + "\n"
 
 
@@ -58,8 +68,9 @@ def replace_footer(text, new_footer):
 
 def main(dry_run=False):
     changed = []
-    for tier in TIERS:
-        folder = os.path.join(ROOT, tier)
+    for folder, back, download in GROUPS:
+        if not os.path.isdir(folder):
+            continue
         items = []
         for path in sorted(glob.glob(os.path.join(folder, "*.md"))):
             with open(path, encoding="utf-8") as f:
@@ -102,7 +113,7 @@ def main(dry_run=False):
             else:
                 nxt = None
 
-            new_footer = build_footer(prev, nxt)
+            new_footer = build_footer(prev, nxt, back, download)
             new_text = replace_footer(item["text"], new_footer)
             if new_text != item["text"]:
                 changed.append(item["path"])

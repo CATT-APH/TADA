@@ -108,7 +108,32 @@ jobs:
               out = f"pdf/{tier}-bundle.pdf"
               print(f"Bundling {tier}: {pdfs}")
               subprocess.run(["pdfunite", *pdfs, out], check=True)
+
+          # OpenSCAD lives at the top level (openscad/), outside the Adventure Map.
+          items = []
+          for src in sorted(glob.glob("openscad/*.md")):
+              with open(src, encoding="utf-8") as f:
+                  text = f.read()
+              order = fm.get_order(text)
+              if order is None:
+                  continue  # README.md and LICENSE.md have no order
+              items.append((order, f"pdf/openscad/{os.path.splitext(os.path.basename(src))[0]}.pdf"))
+          items.sort(key=lambda x: x[0])
+          pdfs = [p for _, p in items]
+          if pdfs:
+              print(f"Bundling openscad: {pdfs}")
+              subprocess.run(["pdfunite", *pdfs, "pdf/openscad-bundle.pdf"], check=True)
           PYEOF
+
+      - name: Build the OpenSCAD download (one zip: lessons, SVGs, PDF, license)
+        run: |
+          rm -rf /tmp/OpenSCAD && mkdir -p /tmp/OpenSCAD
+          cp openscad/*.md /tmp/OpenSCAD/
+          cp -r openscad/svg /tmp/OpenSCAD/svg
+          cp pdf/openscad-bundle.pdf "/tmp/OpenSCAD/Creating-2D-and-3D-Tactile-Math.pdf"
+          rm -f openscad/OpenSCAD.zip
+          (cd /tmp && zip -r OpenSCAD.zip OpenSCAD)
+          mv /tmp/OpenSCAD.zip openscad/OpenSCAD.zip
 
       - name: Zip all PDFs into one download
         run: |
@@ -120,6 +145,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add pdf/
+          git add pdf/ openscad/OpenSCAD.zip
           git diff --cached --quiet || git commit -m "Auto-generate PDFs from Markdown"
           git push

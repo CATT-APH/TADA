@@ -85,23 +85,7 @@ Iterate (repeatedly produce) digital designs, change shapes as desired, and prac
 
 ## OpenSCAD: Moving from 2D to 3D Design
 
-[Download all OpenSCAD lessons](../pdf/openscad-bundle.pdf)
-
-<!-- AUTO-GENERATED:openscad -->
-### [Moving from 2D to 3D design](adventure_map_activities/openscad/2d-3d-tactile-math-overview.md)
-
-### [Section A: Making 2D Shapes in OpenSCAD](adventure_map_activities/openscad/section-a-making-2d-shapes.md)
-
-- [Activity A.1: Create a Square in OpenSCAD](adventure_map_activities/openscad/a1-create-a-square.md)
-- [Activity A.2: Basic Shapes in OpenSCAD](adventure_map_activities/openscad/a2-basic-shapes.md)
-- [Activity A.3: Rotating, Translating, Scaling and Mirroring Shapes](adventure_map_activities/openscad/a3-rotating-translating-scaling-mirroring.md)
-
-### Programming in OpenSCAD — Section B
-
-- [Activity B.1: Adding and Subtracting Objects](adventure_map_activities/openscad/b1-adding-and-subtracting-objects.md)
-- [Activity B.2: Moving from 2D to 3D](adventure_map_activities/openscad/b2-moving-from-2d-to-3d.md)
-- [Activity B.3: True 3D Models](adventure_map_activities/openscad/b3-true-3d-models.md)
-<!-- END AUTO-GENERATED:openscad -->
+OpenSCAD has its own home outside the Adventure Map: **[OpenSCAD: Creating 2D and 3D Tactile Math](../openscad/README.md)** (lessons, SVG drawings, and a zip download).
 
 ### [Section C: Guide to Published 3D Printable STEM Models](../dev/embeds/resources_page/3D_PRINTABLE_STEM_RESOURCES.md)
 

@@ -7,11 +7,11 @@ index_title: "True 3D Models"
 section_code: "B"
 section: "Programming in OpenSCAD — Section B"
 next_override_title: "Section C: 3D Printable STEM Models"
-next_override_path: "../../../dev/embeds/resources_page/3D_PRINTABLE_STEM_RESOURCES.md"
+next_override_path: "../dev/embeds/resources_page/3D_PRINTABLE_STEM_RESOURCES.md"
 ---
 # Activity B.3. True 3D models
 
-[Download this activity](../../../pdf/adventure_map/adventure_map_activities/openscad/b3-true-3d-models.pdf)
+[Download this activity](../pdf/openscad/b3-true-3d-models.pdf)
 
 In addition to the 2D basic shapes we saw back in Activity A, OpenSCAD has 3D primitives like cube and cylinder that work similarly, but are of course three-dimensional. The basic 3D shapes are the cube, cylinder, sphere, and polyhedron. Each one is pretty similar to the related two-dimensional shape.
 
@@ -29,7 +29,7 @@ All the activities here assume that OpenSCAD is open and working, and that you h
 The file ending in .scad can be edited in OpenSCAD going forward. (SVG files can be opened in OpenSCAD, but not edited.) Now that we have saved the file we can try rendering, exporting and printing it.
 
 - To get a 3D print rather than a 2D tactile drawing, we need to export a different file. Go to the File menu and then Export and select Export to STL. STL files are what a 3D printer requires.
-- For more on 3D printing, see the ["3D Printing" section](https://docs.google.com/document/d/1E1SoR_GOsQuL9bapZPRLPeZNXXqZlf9X/edit#heading=h.x0qai09cef4l) in the Introduction of this guide.
+- For more on 3D printing, see the ["3D Printing" section](2d-3d-tactile-math-overview.md#3d-printing) in the Introduction of this guide.
 - In "Advanced Features" at the end of this Activity, we discuss techniques for creating both 2D and 3D shapes, which you can find in detail in Activity A.1 and B.2, respectively.
 
 ## Basic 3D Shapes
@@ -98,7 +98,7 @@ hull() {
 }
 ```
 
-![A square with rounded corners, file hull.svg](https://tada.wssb.wa.gov/images/hull.svg)
+![A square with rounded corners, file hull.svg](svg/hull.svg)
 
 *A square with rounded corners, file hull.svg*
 
@@ -115,7 +115,7 @@ offset(5) offset(-15) offset(10) {
 }
 ```
 
-![A cross shape with all its hard corners gently rounded](https://tada.wssb.wa.gov/images/offset.svg)
+![A cross shape with all its hard corners gently rounded](svg/offset.svg)
 
 *A cross shape with rounded edges, file offset.svg*
 
@@ -128,7 +128,7 @@ minkowski() {
 }
 ```
 
-![A square with rounded corners, file minkowski.svg](https://tada.wssb.wa.gov/images/minkowski.svg)
+![A square with rounded corners, file minkowski.svg](svg/minkowski.svg)
 
 *A square with rounded corners, file minkowski.svg*
 
@@ -167,8 +167,6 @@ With experience, it will become clearer when this technique makes sense. Take a 
 
 Programming of any sort is not easy. OpenSCAD is a little quirky relative to some languages, but it is a good way of learning geometrical concepts through a text interface. With practice, it is possible to create very complex models. In Section C we give a general review of the models created for the books *Make: Geometry*, *Make: Trigonometry*, and *Make: Calculus* and our two books of science projects, and how to find the various models.
 
-> **Note:** the OpenSCAD screenshot images above already have real descriptive alt text on the original site — carry that over as-is. The plain SVG diagrams (hull.svg, offset.svg, minkowski.svg) currently have empty alt text and would benefit from real descriptions when you migrate the actual image files.
-
 ---
 
-**Previous:** [Activity B.2: Moving from 2D to 3D](b2-moving-from-2d-to-3d.md) · **Next:** [Section C: 3D Printable STEM Models](../../../dev/embeds/resources_page/3D_PRINTABLE_STEM_RESOURCES.md) · **Back to:** [Adventure Map](../../04_ADVENTURE_MAP.md) · [Download all TADA PDFs](../../../pdf/TADA-all-PDFs.zip)
+**Previous:** [Activity B.2: Moving from 2D to 3D](b2-moving-from-2d-to-3d.md) · **Next:** [Section C: 3D Printable STEM Models](../dev/embeds/resources_page/3D_PRINTABLE_STEM_RESOURCES.md) · **Back to:** [OpenSCAD home](README.md) · [Download the OpenSCAD zip](OpenSCAD.zip)
