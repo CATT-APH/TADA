@@ -35,4 +35,4 @@ Every 2D drawing made in these activities is saved as a plain SVG file in the [`
 
 ---
 
-**Home:** [TADA!](../README.md) · **Also see:** [Adventure Map](../adventure_map/04_ADVENTURE_MAP.md)
+**Previous:** [Adventure Map](../adventure_map/04_ADVENTURE_MAP.md) · **Next:** [Contact Us](../05_CONTACT_US.md) · **Home:** [Home](../README.md)
