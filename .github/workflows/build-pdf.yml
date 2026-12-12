@@ -125,7 +125,7 @@ jobs:
               subprocess.run(["pdfunite", *pdfs, "pdf/openscad-bundle.pdf"], check=True)
           PYEOF
 
-      - name: Build the OpenSCAD download (one zip: lessons, SVGs, PDF, license)
+      - name: Build the OpenSCAD download zip
         run: |
           rm -rf /tmp/OpenSCAD && mkdir -p /tmp/OpenSCAD
           cp openscad/*.md /tmp/OpenSCAD/
