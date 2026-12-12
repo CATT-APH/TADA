@@ -94,4 +94,4 @@ OpenSCAD has its own home outside the Adventure Map: **[OpenSCAD: Creating 2D an
 
 ---
 
-**Previous:** [Resources](../03_RESOURCES.md) · **Next:** [Contact Us](../05_CONTACT_US.md) · **Home:** [Home](../README.md)
+**Previous:** [Resources](../03_RESOURCES.md) · **Next:** [OpenSCAD](../openscad/README.md) · **Home:** [Home](../README.md)
