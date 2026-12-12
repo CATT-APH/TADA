@@ -81,21 +81,11 @@ Learn SVG code basics. Translate physical drawings to digital illustrations. Exp
 
 ### [Activity 3: Iterating on SVG Drawings and Beyond](adventure_map_activities/advanced/3_advanced.md)
 Iterate (repeatedly produce) digital designs, change shapes as desired, and practice using SVG syntax to prepare for more advanced coding and drawing skills. Use rendered tactile graphics as a means to draft and revise designs.
-
-### [Moving from 2D to 3D design](adventure_map_activities/advanced/2D3DOverview.md)
-
-### [Section A: Making 2D Shapes in OpenSCAD](adventure_map_activities/advanced/2DIntro.md)
-
-- [Activity A.1: Create a Square in OpenSCAD](adventure_map_activities/advanced/4_advanced.md)
-- [Activity A.2: Basic Shapes in OpenSCAD](adventure_map_activities/advanced/5_advanced.md)
-- [Activity A.3: Rotating, Translating, Scaling and Mirroring Shapes](adventure_map_activities/advanced/6_advanced.md)
-
-### Programming in OpenSCAD — Section B
-
-- [Activity B.1: Adding and Subtracting Objects](adventure_map_activities/advanced/7_advanced.md)
-- [Activity B.2: Moving from 2D to 3D](adventure_map_activities/advanced/8_advanced.md)
-- [Activity B.3: True 3D Models](adventure_map_activities/advanced/9_advanced.md)
 <!-- END AUTO-GENERATED:advanced -->
+
+## OpenSCAD: Moving from 2D to 3D Design
+
+OpenSCAD has its own home outside the Adventure Map: **[OpenSCAD: Creating 2D and 3D Tactile Math](../openscad/README.md)** (lessons, SVG drawings, and a zip download).
 
 ### [Section C: Guide to Published 3D Printable STEM Models](../dev/embeds/resources_page/3D_PRINTABLE_STEM_RESOURCES.md)
 

@@ -1,0 +1,11 @@
+<?xml version="1.0" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="48mm" height="36mm" viewBox="-33 -26 48 36" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<title>OpenSCAD Model</title>
+<path d="
+M -7.5,-12.9904 L -15,-25.9808 L -32.3205,-15.9808 L -24.8205,-2.99038 z
+" stroke="black" fill="lightgray" stroke-width="0.5"/>
+<path d="
+M 15,-0 L 7.5,-12.9904 L -9.82051,-2.99038 L -2.32051,10 z
+" stroke="black" fill="lightgray" stroke-width="0.5"/>
+</svg>

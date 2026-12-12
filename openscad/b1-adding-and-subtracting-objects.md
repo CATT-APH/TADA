@@ -1,7 +1,7 @@
 ---
 title: "Activity B.1. Adding and Subtracting Objects"
 description: "Tactile Art & Design Adventures by the Center for Assistive Technology Training Northwest, WSSB"
-order: 9
+order: 6
 nav_title: "Adding & Subtracting"
 index_title: "Adding and Subtracting Objects"
 section_code: "B"
@@ -9,7 +9,7 @@ section: "Programming in OpenSCAD — Section B"
 ---
 # Activity B.1. Adding and Subtracting Objects
 
-[Download this activity](../../../pdf/adventure_map/adventure_map_activities/advanced/7_advanced.pdf)
+[Download this activity](../pdf/openscad/b1-adding-and-subtracting-objects.pdf)
 
 OpenSCAD is a constructive-geometry CAD program. What that means is that a user defines an object and then modifies it in various ways, like scaling it, rotating, and so on. In this activity we are going to look at ways to merge objects together, or to use one object as a shaped hole in another. We can also save just the intersection of two objects.
 
@@ -48,7 +48,7 @@ union() {
 
 We enclose the two things we want to add together inside curly braces. By convention people indent what is inside the braces, plus the second brace, to make it easier to read.
 
-![L-shaped figure, file union.svg](https://tada.wssb.wa.gov/images/union.svg)
+![L-shaped figure, file union.svg](svg/union.svg)
 
 *L-shaped figure, file union.svg*
 
@@ -116,7 +116,7 @@ difference() {
 }
 ```
 
-![A circle with an L-shaped bite out of the upper right, file complexdifference.svg](https://tada.wssb.wa.gov/images/complexdifference.svg)
+![A circle with an L-shaped bite out of the upper right, file complexdifference.svg](svg/complexdifference.svg)
 
 *A circle with an L-shaped bite out of the upper right, file complexdifference.svg*
 
@@ -136,7 +136,7 @@ for(i = [0:1:4]) {
 
 The first time i = 0, and we use that value to see how much to translate (i times zero, or zero). The next time we translate one times 10, (10 mm) and so on. When we have gone through the fifth time, i = 4, and we translate 40 mm to draw our last 5 mm circle. You can leave out the center number (how much to step) if you are stepping by 1 each time, but we included it here for completeness.
 
-![Five circles in a line, touching each other, file forloop.svg](https://tada.wssb.wa.gov/images/forloop.svg)
+![Five circles in a line, touching each other, file forloop.svg](svg/forloop.svg)
 
 *Five circles in a line, touching each other, file forloop.svg*
 
@@ -191,8 +191,6 @@ circle(sqrt(2));
 
 You can find the full list, and the relevant parameters, on the [OpenSCAD "Mathematical Functions" manual page](https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/Mathematical_Functions).
 
-> **Note:** the images above are embedded from the original site with empty alt text — worth writing real descriptive alt text when you migrate the actual image files over.
-
 ---
 
-**Previous:** [Activity A.3: Rotating, Translating, Scaling](6_advanced.md) · **Next:** [Activity B.2: Moving from 2D to 3D](8_advanced.md) · **Back to:** [Adventure Map](../../04_ADVENTURE_MAP.md) · [Download all TADA PDFs](../../../pdf/TADA-all-PDFs.zip)
+**Previous:** [Activity A.3: Rotating, Translating, Scaling](a3-rotating-translating-scaling-mirroring.md) · **Next:** [Activity B.2: Moving from 2D to 3D](b2-moving-from-2d-to-3d.md) · **Back to:** [OpenSCAD home](README.md) · [Download the OpenSCAD zip](OpenSCAD.zip)

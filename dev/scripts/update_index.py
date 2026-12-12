@@ -4,7 +4,7 @@ Regenerates the beginner/intermediate activity lists inside
 04_ADVENTURE_MAP.md from each file's frontmatter (order, index_title,
 summary, goals).
 
-The advanced tier is generated too, but grouped: each file's `section:`
+The other folders (advanced, openscad, ...) are generated too, but grouped: each file's `section:`
 field becomes a heading, activities are auto-numbered inside their section
 ("Activity 1", or "Activity A.1" when `section_code: A` is set), and a file
 with `kind: page` is the section's intro page (the heading links to it and
@@ -27,6 +27,10 @@ outside the markers, is left untouched:
     ...
     <!-- END AUTO-GENERATED:advanced -->
 
+    <!-- AUTO-GENERATED:openscad -->
+    ...
+    <!-- END AUTO-GENERATED:openscad -->
+
 If the markers aren't present in the file yet, this script does nothing
 for that tier (opt-in, non-destructive).
 """
@@ -40,7 +44,13 @@ import fm  # noqa: E402
 
 ACTIVITIES_ROOT = os.path.join(os.path.dirname(__file__), "..", "..", "adventure_map", "adventure_map_activities")
 MAP_PATH = os.path.join(os.path.dirname(__file__), "..", "..", "adventure_map", "04_ADVENTURE_MAP.md")
-AUTO_TIERS = ["beginner", "intermediate"]  # flat numbered lists; advanced is built by render_advanced()
+AUTO_TIERS = ["beginner", "intermediate"]  # flat numbered lists
+# Every other folder under adventure_map_activities (advanced, openscad, ...) is rendered
+# as titled sections by render_sections(). Each needs its own marker pair in 04_ADVENTURE_MAP.md.
+SECTION_TIERS = sorted(
+    d for d in os.listdir(ACTIVITIES_ROOT)
+    if os.path.isdir(os.path.join(ACTIVITIES_ROOT, d)) and d not in AUTO_TIERS
+)
 
 
 def collect_tier(tier):
@@ -73,9 +83,9 @@ def render_block(items):
     return "\n\n".join(chunks) + ("\n" if chunks else "")
 
 
-def collect_advanced():
+def collect_sections(tier):
     items = []
-    for path in sorted(glob.glob(os.path.join(ACTIVITIES_ROOT, "advanced", "*.md"))):
+    for path in sorted(glob.glob(os.path.join(ACTIVITIES_ROOT, tier, "*.md"))):
         with open(path, encoding="utf-8") as f:
             text = f.read()
         order = fm.get_order(text)
@@ -85,19 +95,19 @@ def collect_advanced():
         items.append({
             "order": order,
             "data": data,
-            "relpath": f"adventure_map_activities/advanced/{os.path.basename(path)}",
+            "relpath": f"adventure_map_activities/{tier}/{os.path.basename(path)}",
         })
     items.sort(key=lambda i: i["order"])
     return items
 
 
-def render_advanced(items):
+def render_sections(items):
     labels = fm.assign_labels(items)
     groups = {}
     for it in items:
         section = it["data"].get("section")
         if not section:
-            print(f"WARNING: advanced file {it['relpath']} has no `section:`; left out of the index.")
+            print(f"WARNING: {it['relpath']} has no `section:`; left out of the index.")
             continue
         g = groups.setdefault(section, {"first": it["order"], "page": None, "acts": []})
         if it["data"].get("kind") == "page":
@@ -152,9 +162,10 @@ def main(dry_run=False):
         if did:
             touched_tiers.append(tier)
 
-    text, did = replace_marker_block(text, "advanced", render_advanced(collect_advanced()))
-    if did:
-        touched_tiers.append("advanced")
+    for tier in SECTION_TIERS:
+        text, did = replace_marker_block(text, tier, render_sections(collect_sections(tier)))
+        if did:
+            touched_tiers.append(tier)
 
     with open(MAP_PATH, encoding="utf-8") as f:
         original = f.read()
