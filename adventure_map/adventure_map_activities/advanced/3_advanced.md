@@ -6,6 +6,8 @@ nav_title: "Iterating on SVG Drawings & Beyond"
 summary: "Iterate (repeatedly produce) digital designs, change shapes as desired, and practice using SVG syntax to prepare for more advanced coding and drawing skills. Use rendered tactile graphics as a means to draft and revise designs."
 index_title: "Iterating on SVG Drawings and Beyond"
 section: "Intro to SVG"
+next_override_title: "2D to 3D Overview"
+next_override_path: "../../../openscad/2d-3d-tactile-math-overview.md"
 ---
 # Activity 3, Advanced - Iterating on SVG Drawings & Beyond
 
@@ -106,4 +108,4 @@ Thank you so much for exploring with us!
 
 ---
 
-**Previous:** [Activity 2: Digitizing Drawings with SVG Code](2_advanced.md) · **Next:** [2D to 3D Overview](2D3DOverview.md) · **Back to:** [Adventure Map](../../04_ADVENTURE_MAP.md) · [Download all TADA PDFs](../../../pdf/TADA-all-PDFs.zip)
+**Next:** [2D to 3D Overview](../../../openscad/2d-3d-tactile-math-overview.md) · **Back to:** [Adventure Map](../../04_ADVENTURE_MAP.md) · [Download all TADA PDFs](../../../pdf/TADA-all-PDFs.zip)

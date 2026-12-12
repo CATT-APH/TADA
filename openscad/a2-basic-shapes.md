@@ -1,7 +1,7 @@
 ---
 title: "Activity A.2. Basic Shapes in OpenSCAD"
 description: "Tactile Art & Design Adventures by the Center for Assistive Technology Training Northwest, WSSB"
-order: 7
+order: 4
 nav_title: "Basic Shapes"
 index_title: "Basic Shapes in OpenSCAD"
 section_code: "A"
@@ -9,7 +9,7 @@ section: "Section A: Making 2D Shapes in OpenSCAD"
 ---
 # Activity A.2. Basic Shapes in OpenSCAD
 
-[Download this activity](../../../pdf/adventure_map/adventure_map_activities/advanced/5_advanced.pdf)
+[Download this activity](../pdf/openscad/a2-basic-shapes.pdf)
 
 Now that we have tried out the workflow for creating a square, we can try out other built-in 2D shapes as well as adding, subtracting or intersecting two or more shapes. We used a square the most straightforward way, by just specifying a side. OpenSCAD also lets you create "squares" (rectangles, really) with sides that are different lengths. You can also create circles, and general polygons.
 
@@ -40,7 +40,7 @@ square([25, 100]);
 
 creates a rectangle 25 mm long and 100 mm high.
 
-![A rectangle 25 by 100, file square25,100.svg](https://tada.wssb.wa.gov/images/square25,100.svg)
+![A rectangle 25 by 100, file square25,100.svg](svg/square25,100.svg)
 
 *A rectangle 25 by 100, file square25,100.svg*
 
@@ -58,7 +58,7 @@ circle(25);
 
 which accomplishes the same thing. (There are other ways to specify a circle, but we will leave you with just these two.)
 
-![A circle of 25 mm radius, file circle25.svg](https://tada.wssb.wa.gov/images/circle25.svg)
+![A circle of 25 mm radius, file circle25.svg](svg/circle25.svg)
 
 *A circle of 25 mm radius, file circle25.svg*
 
@@ -70,7 +70,7 @@ circle(r = 25, $fn = 3);
 
 where $fn = 3 tells us that the number of facets is 3, and the radius is the distance from the center of the shape to a vertex. (This is called the "inscribed polygon" of the circle of the same radius; it is the biggest polygon that can be drawn that will fit entirely inside the circle.) If $fn = 5, we would get a pentagon, and so on.
 
-![A "circle" turned into a triangle of radius 25, file radius25.svg](https://tada.wssb.wa.gov/images/radius25.svg)
+![A "circle" turned into a triangle of radius 25, file radius25.svg](svg/radius25.svg)
 
 *A "circle" turned into a triangle of radius 25, file radius25.svg*
 
@@ -86,14 +86,12 @@ polygon(points = [ [0, 0], [100, 0], [50, 100] ]);
 
 Note that each (x, y) coordinate pair is enclosed in a pair of square brackets, and the whole set is inside another set of square brackets and a pair of parentheses. Be careful not to mix those up since they mean different things in OpenSCAD.
 
-![A triangle created with the polygon function, file polygon.svg](https://tada.wssb.wa.gov/images/polygon.svg)
+![A triangle created with the polygon function, file polygon.svg](svg/polygon.svg)
 
 *A triangle created with the polygon function, file polygon.svg*
 
 This polygon can be as complex as we want. By default the first and last points in the list will be connected. There are many more options and tricks in the [OpenSCAD manual "2D Subsystem"](https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/Using_the_2D_Subsystem) page.
 
-> **Note:** the images above are embedded from the original site with empty alt text — worth writing real descriptive alt text when you migrate the actual image files over.
-
 ---
 
-**Previous:** [Activity A.1: Create a Square](4_advanced.md) · **Next:** [Activity A.3: Rotating, Translating, Scaling](6_advanced.md) · **Back to:** [Adventure Map](../../04_ADVENTURE_MAP.md) · [Download all TADA PDFs](../../../pdf/TADA-all-PDFs.zip)
+**Previous:** [Activity A.1: Create a Square](a1-create-a-square.md) · **Next:** [Activity A.3: Rotating, Translating, Scaling](a3-rotating-translating-scaling-mirroring.md) · **Back to:** [OpenSCAD home](README.md) · [Download the OpenSCAD zip](OpenSCAD.zip)

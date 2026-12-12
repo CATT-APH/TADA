@@ -1,7 +1,7 @@
 ---
 title: "Activity B.2. Moving from 2D to 3D"
 description: "Tactile Art & Design Adventures by the Center for Assistive Technology Training Northwest, WSSB"
-order: 10
+order: 7
 nav_title: "Moving from 2D to 3D"
 index_title: "Moving from 2D to 3D"
 section_code: "B"
@@ -9,7 +9,7 @@ section: "Programming in OpenSCAD — Section B"
 ---
 # Activity B.2. Moving from 2D to 3D
 
-[Download this activity](../../../pdf/adventure_map/adventure_map_activities/advanced/8_advanced.pdf)
+[Download this activity](../pdf/openscad/b2-moving-from-2d-to-3d.pdf)
 
 Everything we have seen so far has been aimed at two dimensions, creating an output in SVG format for a 2D tactile drawing. Now, we will move on to 3D objects for a 3D printer. OpenSCAD has 3D shapes that correspond to the 2D one (for example, sphere versus circle) and we will get to those in the next Activity. The easiest transformation is to just extrude the shape into the third dimension.
 
@@ -29,7 +29,7 @@ All the activities here assume that OpenSCAD is open and working, and that you h
 The file ending in .scad can be edited in OpenSCAD going forward. (SVG files can be opened in OpenSCAD, but not edited.) Now that we have saved the file we can try rendering, exporting and printing it.
 
 - To get a 3D print rather than a 2D tactile drawing, we need to export a different file. Go to the File menu and then Export and select Export to STL. STL files are what a 3D printer requires.
-- For more on 3D printing, see the ["3D Printing" section](https://docs.google.com/document/d/1Elur3TRzZrUaNlKuASwIomChFhtkDrO-/edit#heading=h.3o1w03er9c30) in the Introduction of this guide.
+- For more on 3D printing, see the ["3D Printing" section](2d-3d-tactile-math-overview.md#3d-printing) in the Introduction of this guide.
 
 ## Teaching Tip: File Type
 
@@ -79,8 +79,6 @@ rotate_extrude(angle = 270) translate([25, 0, 0]) circle(20);
 
 ![A partial torus, as if someone took a bit out of a doughnut.](https://tada.wssb.wa.gov/images/partial_torus.png)
 
-> **Note:** the images above already have real descriptive alt text on the original site (unlike the SVG diagrams in earlier activities) — carry that alt text over as-is when you migrate the actual image files.
-
 ---
 
-**Previous:** [Activity B.1: Adding & Subtracting](7_advanced.md) · **Next:** [Activity B.3: True 3D Models](9_advanced.md) · **Back to:** [Adventure Map](../../04_ADVENTURE_MAP.md) · [Download all TADA PDFs](../../../pdf/TADA-all-PDFs.zip)
+**Previous:** [Activity B.1: Adding & Subtracting](b1-adding-and-subtracting-objects.md) · **Next:** [Activity B.3: True 3D Models](b3-true-3d-models.md) · **Back to:** [OpenSCAD home](README.md) · [Download the OpenSCAD zip](OpenSCAD.zip)
