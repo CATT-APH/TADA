@@ -1,7 +1,8 @@
 <?xml version="1.0" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg width="20mm" height="20mm" viewBox="-5 -15 20 20" xmlns="http://www.w3.org/2000/svg" version="1.1">
-<title>OpenSCAD Model</title>
+<svg role="img" aria-labelledby="svg-title svg-desc" width="20mm" height="20mm" viewBox="-5 -15 20 20" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<title id="svg-title">Rounded square from minkowski</title>
+<desc id="svg-desc">A light gray square 20 mm on each side with rounded corners, the same outline as the hull example.</desc>
 <path d="
 M 11.9134,-14.6194 L 10,-15 L 0,-15 L -1.91342,-14.6194 L -3.53553,-13.5355 L -4.6194,-11.9134
  L -5,-10 L -5,-0 L -4.6194,1.91342 L -3.53553,3.53553 L -1.91342,4.6194 L 0,5

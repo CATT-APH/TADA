@@ -40,7 +40,7 @@ square([25, 100]);
 
 creates a rectangle 25 mm long and 100 mm high.
 
-![A rectangle 25 by 100, file square25,100.svg](svg/square25,100.svg)
+![A rectangle 25 by 100](svg/square25,100.svg)
 
 *A rectangle 25 by 100, file square25,100.svg*
 
@@ -58,7 +58,7 @@ circle(25);
 
 which accomplishes the same thing. (There are other ways to specify a circle, but we will leave you with just these two.)
 
-![A circle of 25 mm radius, file circle25.svg](svg/circle25.svg)
+![A circle of 25 mm radius](svg/circle25.svg)
 
 *A circle of 25 mm radius, file circle25.svg*
 
@@ -70,7 +70,7 @@ circle(r = 25, $fn = 3);
 
 where $fn = 3 tells us that the number of facets is 3, and the radius is the distance from the center of the shape to a vertex. (This is called the "inscribed polygon" of the circle of the same radius; it is the biggest polygon that can be drawn that will fit entirely inside the circle.) If $fn = 5, we would get a pentagon, and so on.
 
-![A "circle" turned into a triangle of radius 25, file radius25.svg](svg/radius25.svg)
+![A "circle" turned into a triangle of radius 25](svg/radius25.svg)
 
 *A "circle" turned into a triangle of radius 25, file radius25.svg*
 
@@ -86,7 +86,7 @@ polygon(points = [ [0, 0], [100, 0], [50, 100] ]);
 
 Note that each (x, y) coordinate pair is enclosed in a pair of square brackets, and the whole set is inside another set of square brackets and a pair of parentheses. Be careful not to mix those up since they mean different things in OpenSCAD.
 
-![A triangle created with the polygon function, file polygon.svg](svg/polygon.svg)
+![A triangle created with the polygon function](svg/polygon.svg)
 
 *A triangle created with the polygon function, file polygon.svg*
 

@@ -1,7 +1,8 @@
 <?xml version="1.0" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg width="45mm" height="45mm" viewBox="0 -45 45 45" xmlns="http://www.w3.org/2000/svg" version="1.1">
-<title>OpenSCAD Model</title>
+<svg role="img" aria-labelledby="svg-title svg-desc" width="45mm" height="45mm" viewBox="0 -45 45 45" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<title id="svg-title">L-shaped figure</title>
+<desc id="svg-desc">A light gray L shape, 45 mm by 45 mm: a vertical bar 15 mm wide down the left side and a horizontal bar 15 mm tall along the bottom.</desc>
 <path d="
 M 15,-15 L 15,-45 L 0,-45 L 0,-0 L 45,-0 L 45,-15
  z

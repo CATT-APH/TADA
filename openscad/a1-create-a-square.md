@@ -23,7 +23,7 @@ Steps:
 square(25);
 ```
 
-![A square, file square25.svg](svg/square25.svg)
+![A square](svg/square25.svg)
 
 *A square, file square25.svg*
 
