@@ -48,7 +48,7 @@ union() {
 
 We enclose the two things we want to add together inside curly braces. By convention people indent what is inside the braces, plus the second brace, to make it easier to read.
 
-![L-shaped figure, file union.svg](svg/union.svg)
+![L-shaped figure](svg/union.svg)
 
 *L-shaped figure, file union.svg*
 
@@ -116,7 +116,7 @@ difference() {
 }
 ```
 
-![A circle with an L-shaped bite out of the upper right, file complexdifference.svg](svg/complexdifference.svg)
+![A circle with an L-shaped bite out of the upper right](svg/complexdifference.svg)
 
 *A circle with an L-shaped bite out of the upper right, file complexdifference.svg*
 
@@ -136,7 +136,7 @@ for(i = [0:1:4]) {
 
 The first time i = 0, and we use that value to see how much to translate (i times zero, or zero). The next time we translate one times 10, (10 mm) and so on. When we have gone through the fifth time, i = 4, and we translate 40 mm to draw our last 5 mm circle. You can leave out the center number (how much to step) if you are stepping by 1 each time, but we included it here for completeness.
 
-![Five circles in a line, touching each other, file forloop.svg](svg/forloop.svg)
+![Five circles in a line, touching each other](svg/forloop.svg)
 
 *Five circles in a line, touching each other, file forloop.svg*
 

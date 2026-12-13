@@ -1,7 +1,8 @@
 <?xml version="1.0" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg width="100mm" height="100mm" viewBox="-50 -50 100 100" xmlns="http://www.w3.org/2000/svg" version="1.1">
-<title>OpenSCAD Model</title>
+<svg role="img" aria-labelledby="svg-title svg-desc" width="100mm" height="100mm" viewBox="-50 -50 100 100" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<title id="svg-title">Circle with an L-shaped bite</title>
+<desc id="svg-desc">A light gray circle 100 mm across with an L-shaped notch cut out of its upper right. A tiny triangular sliver of the circle is left floating inside the notch near the top right.</desc>
 <path d="
 M 15.4508,47.5528 L 25,43.3013 L 33.4565,37.1572 L 40.4508,29.3893 L 45.6773,20.3368 L 48.9074,10.3956
  L 50,-0 L 48.9074,-10.3956 L 47.4113,-15 L 15,-15 L 15,-47.6487 L 5.22642,-49.7261

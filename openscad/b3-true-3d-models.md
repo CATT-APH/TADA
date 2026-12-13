@@ -77,13 +77,13 @@ difference() {
 }
 ```
 
-![A simple "house" with a cube base, a rectangular open space for a door, a roof with a triangular cross section, and a chimney with a hexagonal cross section.](https://tada.wssb.wa.gov/images/house.png)
+![A simple "house" with a cube base, a rectangular open space for a door, a roof with a triangular cross section, and a chimney with a hexagonal cross section.](images/house.png)
 
 The initial cube creates the vertical walls of the house. The roof was then added as a cylinder that was rotated to have one end facing the front of the house, and translated to that the top of the initial cube runs exactly through its center. Setting $fn = 4 for this cylinder gives it a square profile, creating a 90-degree peak at the top of the roof. This shape also could have been produced using another cube, but it would have required a slightly more complicated rotation, and we would have needed a factor of the square root of 2 to calculate the correct dimensions.
 
 The chimney is a simple cylinder protruding through the roof. This cylinder is actually a heptagonal (7-sided) prism, due to letting OpenSCAD automatically choose the number of sides for this scale. Finally, we used a union to join all of these shapes together, and a difference to subtract a smaller cube from this unioned shape to create a doorway into our house. If you would like to try a more-complex example, in our *Make: Geometry* book we gradually build up a complex castle in OpenSCAD. The photo that follows is the final state, from Chapter 13.
 
-![A square castle with turrets at each corner, a rounded main door, and Gothic arch windows all around. Crennelations are arranged all around the top of each wall.](https://tada.wssb.wa.gov/images/castle.jpg)
+![A square castle with turrets at each corner, a rounded main door, and Gothic arch windows all around. Crennelations are arranged all around the top of each wall.](images/castle.jpg)
 
 ## Advanced Features: hull(), offset(), and minkowski() Modules
 
@@ -98,7 +98,7 @@ hull() {
 }
 ```
 
-![A square with rounded corners, file hull.svg](svg/hull.svg)
+![A square with rounded corners](svg/hull.svg)
 
 *A square with rounded corners, file hull.svg*
 
@@ -128,7 +128,7 @@ minkowski() {
 }
 ```
 
-![A square with rounded corners, file minkowski.svg](svg/minkowski.svg)
+![A square with rounded corners](svg/minkowski.svg)
 
 *A square with rounded corners, file minkowski.svg*
 

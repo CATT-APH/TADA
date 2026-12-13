@@ -46,7 +46,7 @@ linear_extrude(height = 5, scale = 1.0) difference() {
 }
 ```
 
-![An OpenSCAD screenshot which shows a 3D shape that looks like a three-dimensional letter "L", parallel to the xy plane.](https://tada.wssb.wa.gov/images/linear_extrude.png)
+![An OpenSCAD screenshot which shows a 3D shape that looks like a three-dimensional letter "L", parallel to the xy plane.](images/linear_extrude.png)
 
 Note that we just add the linear_extrude function to the front of our model (enclosing what comes after it), as if it was a scale or translate function. The height parameter (which has to be called that, case sensitive) tells us that the resulting L will be 5 mm thick, and the scale parameter says that it will not get bigger or smaller as we extrude it. For example, if we make scale = 0.5,
 
@@ -57,7 +57,7 @@ linear_extrude(height = 5, scale = 0.5) difference() {
 }
 ```
 
-![An OpenSCAD screenshot which shows a 3D shape that looks like a three-dimensional letter "L", as in the previous screenshot, but now the L gets smaller in the z dimension until it is half the size at the highest z. The lower left corner of the L shape is the same for both shapes.](https://tada.wssb.wa.gov/images/linear_extrudescale.png)
+![An OpenSCAD screenshot which shows a 3D shape that looks like a three-dimensional letter "L", as in the previous screenshot, but now the L gets smaller in the z dimension until it is half the size at the highest z. The lower left corner of the L shape is the same for both shapes.](images/linear_extrudescale.png)
 
 Now the L gets smaller as we go up in the z dimension. (You can omit the scale parameter if it equals 1, which is the default, but we used it here to make the point.) The linear_extrude function has fancier parameters as well which you can explore, but this capability should be enough for now. If you are extruding in other than the z direction you may need to add other parameters.
 
@@ -69,7 +69,7 @@ The rotate_extrude module takes a 2D shape in the x/y plane and first rotates it
 rotate_extrude() translate([25, 0, 0]) circle(20);
 ```
 
-![A torus, or doughnut shape, in OpenSCAD](https://tada.wssb.wa.gov/images/torus.png)
+![A torus, or doughnut shape, in OpenSCAD](images/torus.png)
 
 If we now introduce the angle parameter, we can just get part of our doughnut.
 
@@ -77,7 +77,7 @@ If we now introduce the angle parameter, we can just get part of our doughnut.
 rotate_extrude(angle = 270) translate([25, 0, 0]) circle(20);
 ```
 
-![A partial torus, as if someone took a bit out of a doughnut.](https://tada.wssb.wa.gov/images/partial_torus.png)
+![A partial torus, as if someone took a bit out of a doughnut.](images/partial_torus.png)
 
 ---
 

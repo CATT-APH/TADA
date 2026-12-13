@@ -34,7 +34,7 @@ The file ending in .scad can be edited in OpenSCAD going forward. (SVG files can
 
 OpenSCAD uses a Cartesian coordinate system (x and y axes in 2D, and x, y, and z in 3D). This means we have two right-angle axes (or three, in 3D) crossing at the point x = 0 and y = 0. This is in the lower left-hand corner of the pair of axes that follows, where they cross. (Negative numbers would be to the left for negative x values, and down for negative y values.)
 
-![A pair of axes, only showing positive directions, file axes.svg](svg/axes.svg)
+![A pair of axes, only showing positive directions](svg/axes.svg)
 
 *A pair of axes, only showing positive directions, file axes.svg*
 
@@ -71,7 +71,7 @@ rotate([0, 0, 30]) square([15, 20]);
 
 The first two zeroes in the rotate function show that we are not rotating around the x and y axis However this rotates using the line that forms the bottom of the rectangle:
 
-![A square rotated by sweeping the line that forms its bottom (y = 0) line by 30 degrees, file rotatesquare.svg](svg/rotatesquare.svg)
+![A square rotated by sweeping the line that forms its bottom (y = 0) line by 30 degrees](svg/rotatesquare.svg)
 
 *A square rotated by sweeping the line that forms its bottom (y = 0) line by 30 degrees, file rotatesquare.svg*
 
@@ -101,7 +101,7 @@ translate([15, 0, 0]) rotate([0, 0, 120]) square([15, 20]);
 
 Note that the order matters, and OpenSCAD executes the functions from right to left - creating the rectangle in both cases, but in the first one translating then rotating, and the reverse for the second. Both squares are shown relative to each other here:
 
-![The two examples of rotating and translating a square shown together, file rotatetranslatesquare.svg](svg/rotatetranslatesquare.svg)
+![The two examples of rotating and translating a square shown together](svg/rotatetranslatesquare.svg)
 
 *The two examples of rotating and translating a square shown together, file rotatetranslatesquare.svg*
 
@@ -137,7 +137,7 @@ scale([1, 2, 0]) circle(15);
 
 which gives an ellipse that has a 15 mm semiminor axis in x and a 30 mm semimajor axis in y. (There is no built-in ellipse datatype.)
 
-![An ellipse from scaling a circle in the y-dimension, file scalecircle.svg](svg/scalecircle.svg)
+![An ellipse from scaling a circle in the y-dimension](svg/scalecircle.svg)
 
 *An ellipse from scaling a circle in the y-dimension, file scalecircle.svg*
 
@@ -151,11 +151,11 @@ rotate([0, 0, 45]) scale([1, 2, 0]) square(20, center = true);
 
 You can see these two options relative to each other here:
 
-![A square rotated and then scaled to create a rhombus, file scalerotatesquare.svg](svg/scalerotatesquare.svg)
+![A square rotated and then scaled to create a rhombus](svg/scalerotatesquare.svg)
 
 *A square rotated and then scaled to create a rhombus, file scalerotatesquare.svg*
 
-![A square scaled then rotated to create a rectangle oriented diagonally, file rotatescalesquare.svg](svg/rotatescalesquare.svg)
+![A square scaled then rotated to create a rectangle oriented diagonally](svg/rotatescalesquare.svg)
 
 *A square scaled then rotated to create a rectangle oriented diagonally, file rotatescalesquare.svg*
 

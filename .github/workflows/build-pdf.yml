@@ -130,6 +130,7 @@ jobs:
           rm -rf /tmp/OpenSCAD && mkdir -p /tmp/OpenSCAD
           cp openscad/*.md /tmp/OpenSCAD/
           cp -r openscad/svg /tmp/OpenSCAD/svg
+          cp -r openscad/images /tmp/OpenSCAD/images
           cp pdf/openscad-bundle.pdf "/tmp/OpenSCAD/Creating-2D-and-3D-Tactile-Math.pdf"
           rm -f openscad/OpenSCAD.zip
           (cd /tmp && zip -r OpenSCAD.zip OpenSCAD)
