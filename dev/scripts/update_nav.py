@@ -37,7 +37,9 @@ BACK_LINK = "**Back to:** [Adventure Map](../../04_ADVENTURE_MAP.md)"
 # its own folder, its own "Back to" link and its own zip download.
 OPENSCAD_DIR = os.path.join(os.path.dirname(__file__), "..", "..", "openscad")
 OPENSCAD_BACK = "**Back to:** [OpenSCAD home](README.md)"
-OPENSCAD_DOWNLOAD = "[Download the OpenSCAD zip](OpenSCAD.zip)"
+# Direct download link: the repo path (OpenSCAD.zip) opens a GitHub page
+# with only a "View raw" button, which readers found confusing.
+OPENSCAD_DOWNLOAD = "[Click here to download the OpenSCAD zip file](https://github.com/CATT-APH/TADA/raw/main/openscad/OpenSCAD.zip)"
 
 # (folder, back link, download link) for every group of ordered pages.
 GROUPS = [(os.path.join(ROOT, t), BACK_LINK, DOWNLOAD_LINK) for t in TIERS]

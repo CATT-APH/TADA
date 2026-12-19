@@ -1,0 +1,9 @@
+/* Print styling for the tagged PDFs (built from HTML by headless Chrome). */
+@page { size: Letter; margin: 0.75in; }
+html { font-size: 12pt; }
+body { max-width: none; margin: 0; padding: 0; line-height: 1.45; }
+img, svg { max-width: 100%; height: auto; }
+figure { margin: 1em 0; break-inside: avoid; }
+p:has(> img) { break-inside: avoid; break-after: avoid; }
+pre, blockquote, table { break-inside: avoid; }
+h1, h2, h3, h4 { break-after: avoid; }

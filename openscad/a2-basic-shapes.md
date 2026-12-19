@@ -94,4 +94,4 @@ This polygon can be as complex as we want. By default the first and last points 
 
 ---
 
-**Previous:** [Activity A.1: Create a Square](a1-create-a-square.md) · **Next:** [Activity A.3: Rotating, Translating, Scaling](a3-rotating-translating-scaling-mirroring.md) · **Back to:** [OpenSCAD home](README.md) · [Download the OpenSCAD zip](OpenSCAD.zip)
+**Previous:** [Activity A.1: Create a Square](a1-create-a-square.md) · **Next:** [Activity A.3: Rotating, Translating, Scaling](a3-rotating-translating-scaling-mirroring.md) · **Back to:** [OpenSCAD home](README.md) · [Click here to download the OpenSCAD zip file](https://github.com/CATT-APH/TADA/raw/main/openscad/OpenSCAD.zip)
