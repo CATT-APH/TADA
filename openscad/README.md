@@ -5,7 +5,7 @@ description: Tactile Art & Design Adventures by the Center for Assistive Technol
 
 # Creating 2D and 3D Tactile Math with OpenSCAD
 
-**[Download everything (OpenSCAD.zip)](OpenSCAD.zip)** — all lessons, the PDF, and the SVG drawings in one folder. It rebuilds automatically whenever a lesson changes.
+**[Click here to download everything as a zip file](https://github.com/CATT-APH/TADA/raw/main/openscad/OpenSCAD.zip)** — all lessons, the PDF, and the SVG drawings in one folder. It rebuilds automatically whenever a lesson changes.
 
 Also: [read the whole guide as one PDF](../pdf/openscad-bundle.pdf) · [browse the SVG drawings](svg/)
 

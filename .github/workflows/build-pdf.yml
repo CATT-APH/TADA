@@ -70,7 +70,14 @@ jobs:
             rel="${file#./}"
             out="pdf/${rel%.md}.pdf"
             mkdir -p "$(dirname "$out")"
-            pandoc "$file" -o "$out" --pdf-engine=xelatex --resource-path=.
+            # Look for images next to the .md file too, so relative paths like
+            # svg/square25.svg resolve (before, they silently dropped out).
+            # OpenSCAD lessons: keep each drawing inline where the text refers
+            # to it, with the lesson's own caption line (which names the .svg
+            # file) right under it, instead of a floating "Figure N".
+            from="markdown"
+            case "$rel" in openscad/*) from="markdown-implicit_figures" ;; esac
+            pandoc "$file" -f "$from" -o "$out" --pdf-engine=xelatex --resource-path=".:$(dirname "$file")"
           done
 
       - name: Bundle each tier's activities into one combined PDF

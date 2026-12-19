@@ -193,4 +193,4 @@ You can find the full list, and the relevant parameters, on the [OpenSCAD "Mathe
 
 ---
 
-**Previous:** [Activity A.3: Rotating, Translating, Scaling](a3-rotating-translating-scaling-mirroring.md) · **Next:** [Activity B.2: Moving from 2D to 3D](b2-moving-from-2d-to-3d.md) · **Back to:** [OpenSCAD home](README.md) · [Download the OpenSCAD zip](OpenSCAD.zip)
+**Previous:** [Activity A.3: Rotating, Translating, Scaling](a3-rotating-translating-scaling-mirroring.md) · **Next:** [Activity B.2: Moving from 2D to 3D](b2-moving-from-2d-to-3d.md) · **Back to:** [OpenSCAD home](README.md) · [Click here to download the OpenSCAD zip file](https://github.com/CATT-APH/TADA/raw/main/openscad/OpenSCAD.zip)
