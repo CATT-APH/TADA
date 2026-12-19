@@ -44,4 +44,4 @@ Teachers who can use a visual interface might find it easier to create models in
 
 ---
 
-**Previous:** [2D to 3D Overview](2d-3d-tactile-math-overview.md) · **Next:** [Activity A.1: Create a Square](a1-create-a-square.md) · **Back to:** [OpenSCAD home](README.md) · [Download the OpenSCAD zip](OpenSCAD.zip)
+**Previous:** [2D to 3D Overview](2d-3d-tactile-math-overview.md) · **Next:** [Activity A.1: Create a Square](a1-create-a-square.md) · **Back to:** [OpenSCAD home](README.md) · [Click here to download the OpenSCAD zip file](https://github.com/CATT-APH/TADA/raw/main/openscad/OpenSCAD.zip)
