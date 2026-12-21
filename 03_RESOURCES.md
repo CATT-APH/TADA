@@ -27,6 +27,7 @@ Tactile world-building is an ongoing adventure. During and beyond this TADA! map
 
 ## Printables
 
+- [All TADA PDFs in one zip](https://github.com/CATT-APH/TADA/raw/main/pdf/TADA-all-PDFs.zip): every page as a PDF, for printing or offline use
 - [For Steps End](dev/embeds/For-Steps-End.pdf)
 - [Forward](dev/embeds/Forward.pdf)
 - [If There is a Wall in Front of Me](dev/embeds/If-there%20is%20a%20wall-in%20front%20of%20me.pdf)
