@@ -33,9 +33,6 @@ The translation from 3D to 2D representations benefits from direct, explicit ins
 **Goals:** Learn how 3D objects are represented as 2D tactile graphics.
 <!-- END AUTO-GENERATED:beginner -->
 
-### Activity 5: Coming Soon
-### Activity 6: Coming Soon
-
 ## Intermediate Points of Interest
 
 [Download all Intermediate activities](../pdf/intermediate-bundle.pdf)
