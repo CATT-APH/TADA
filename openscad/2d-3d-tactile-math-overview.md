@@ -3,8 +3,6 @@ title: "Creating 2D and 3D Tactile Math - Overview"
 description: "Tactile Art & Design Adventures by the Center for Assistive Technology Training Northwest, WSSB"
 order: 1
 nav_title: "2D to 3D Overview"
-prev_override_title: "Activity 3: Iterating on SVG Drawings & Beyond"
-prev_override_path: "../adventure_map/adventure_map_activities/advanced/3_advanced.md"
 kind: "page"
 section: "Moving from 2D to 3D design"
 ---
@@ -71,4 +69,4 @@ There are some efforts in the community (like [3D Make](https://github.com/tdeck
 
 ---
 
-**Previous:** [Activity 3: Iterating on SVG Drawings & Beyond](../adventure_map/adventure_map_activities/advanced/3_advanced.md) · **Next:** [Section A: Making 2D Shapes](section-a-making-2d-shapes.md) · **Back to:** [OpenSCAD home](README.md) · [Click here to download the OpenSCAD zip file](https://github.com/CATT-APH/TADA/raw/main/openscad/OpenSCAD.zip)
+**Next:** [Section A: Making 2D Shapes](section-a-making-2d-shapes.md) · **Back to:** [OpenSCAD home](README.md) · [Click here to download the OpenSCAD zip file](https://github.com/CATT-APH/TADA/raw/main/openscad/OpenSCAD.zip)
