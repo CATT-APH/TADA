@@ -47,7 +47,7 @@ Use the next open number in your category. (For advanced, the file number only h
 
 This is a small metadata header at the very top of the file, between two `---` lines. It's invisible on the actual page — it's what the automation reads to build your navigation links and index entry for you.
 
-# PASTE THIS AT THE START OF YOUR FILE AND FILL IN DATA
+### Paste this at the top of your file
 
 ```markdown
 ---
@@ -60,7 +60,7 @@ summary: "One or two sentences describing what students do in this activity."
 goals: "What students will learn or practice."
 ---
 ```
-# For Example: 
+### Example
 
 ```markdown
 ---

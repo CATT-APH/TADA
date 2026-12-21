@@ -5,7 +5,7 @@ description: Tactile Art & Design Adventures by the Center for Assistive Technol
 
 
 
-## TADA!
+# TADA!
 
 <img src="dev/embeds/TADALogo_tactile.svg" alt="TADA! logo" width="250" role="img">
 TADA! is an acronym for Tactile Art and Design Adventures, and designed to be a free online curriculum for anyone to use with a student of any age and ability who would like to learn nonvisual basic drawing skills, spatial concepts related to coding, and how to create computer graphics.
