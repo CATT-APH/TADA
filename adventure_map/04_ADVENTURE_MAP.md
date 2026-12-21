@@ -83,10 +83,6 @@ Learn SVG code basics. Translate physical drawings to digital illustrations. Exp
 Iterate (repeatedly produce) digital designs, change shapes as desired, and practice using SVG syntax to prepare for more advanced coding and drawing skills. Use rendered tactile graphics as a means to draft and revise designs.
 <!-- END AUTO-GENERATED:advanced -->
 
-## OpenSCAD: Moving from 2D to 3D Design
-
-OpenSCAD has its own home outside the Adventure Map: **[OpenSCAD: Creating 2D and 3D Tactile Math](../openscad/README.md)** (lessons, SVG drawings, and a zip download).
-
 # Need help adding activities? Visit [Instructions](Instructions_to_add_an_activity.md)
 
 

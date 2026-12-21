@@ -8,9 +8,14 @@ description: Tactile Art & Design Adventures by the Center for Assistive Technol
 ## TADA! &nbsp; <sub>SCROLL DOWN! ↓</sub>
 
 <img src="dev/embeds/TADALogo_tactile.svg" alt="TADA! logo" width="250" role="img">
-TADA! is an acronym for Tactile Art and Design Adventures, and designed to be a free online curriculum for anyone to use with a student of any age and ability who would like to learn nonvisual basic drawing skills, spatial concepts related to coding, and how to create computer graphics. TADA offers a set of ten (10) activities that are organized as introductory, intermediate, and advanced "points of interest" that can be followed like an adventure map and punctuated with excitement!
+TADA! is an acronym for Tactile Art and Design Adventures, and designed to be a free online curriculum for anyone to use with a student of any age and ability who would like to learn nonvisual basic drawing skills, spatial concepts related to coding, and how to create computer graphics.
 
 <br clear="left">
+
+## Start Here
+
+- **[Adventure Map](adventure_map/04_ADVENTURE_MAP.md)**: the TADA! activities, organized as introductory, intermediate and advanced "points of interest", from drawing with physical media to coding drawings in SVG.
+- **[OpenSCAD: Creating 2D and 3D Tactile Math](openscad/README.md)**: a stand-alone guide by Joan Horvath and Rich Cameron for making accurate tactile drawings and 3D models by typing code. [Download it all as one zip](https://github.com/CATT-APH/TADA/raw/main/openscad/OpenSCAD.zip).
 
 ---
 
@@ -25,16 +30,11 @@ By following the TADA! map, students can expect to:
 
 <p align="center"><a href="pdf/TADA-all-PDFs.zip">Download all TADA PDFs (ZIP)</a></p>
 
-## Start Here
-
-- **[Adventure Map](adventure_map/04_ADVENTURE_MAP.md)**: the ten TADA! activities, from drawing with physical media to coding drawings in SVG.
-- **[OpenSCAD: Creating 2D and 3D Tactile Math](openscad/README.md)**: a stand-alone guide by Joan Horvath and Rich Cameron for making accurate tactile drawings and 3D models by typing code. [Download it all as one zip](openscad/OpenSCAD.zip).
-
 ## How to Use TADA!
 
 Any individual of any age and ability who may consider themself a student of art and design can benefit from this adventure map. Teachers may use this broadly as a curriculum with students of any age and skill level, with an emphasis on participation to any extent that is meaningful to the student. No aided perfection, please! We encourage all students to create to their heart's desire, and for teachers to embrace all efforts in the spirit of participation.
 
-Although we present a set of ten activities with suggested materials and resources, we encourage adaptations to:
+Although we present a set of activities with suggested materials and resources, we encourage adaptations to:
 
 - All activities
 - Each step of every activity
