@@ -14,7 +14,7 @@ TADA! is an acronym for Tactile Art and Design Adventures, and designed to be a 
 
 ## Start Here
 
-- **[Adventure Map](adventure_map/04_ADVENTURE_MAP.md)**: the TADA! activities, organized as introductory, intermediate and advanced "points of interest", from drawing with physical media to coding drawings in SVG.
+- **[Adventure Map](adventure_map/04_ADVENTURE_MAP.md)**: activities from drawing with physical media to coding drawings in SVG.
 - **[OpenSCAD: Creating 2D and 3D Tactile Math](openscad/README.md)**: a stand-alone guide by Joan Horvath and Rich Cameron for making accurate tactile drawings and 3D models by typing code. [Download it all as one zip](https://github.com/CATT-APH/TADA/raw/main/openscad/OpenSCAD.zip).
 
 ---
