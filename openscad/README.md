@@ -11,7 +11,6 @@ Also: [read the whole guide as one PDF](../pdf/openscad-bundle.pdf) · [browse t
 
 A free set of activity plans for blind and low-vision (BLV) students and their teachers, written by Joan Horvath and Rich Cameron of [Nonscriptum LLC](https://www.nonscriptum.com). Students write short text programs in the free, open-source program [OpenSCAD](https://openscad.org) to make accurate 2D drawings (for swell paper or embossing) and 3D models (for a 3D printer). The whole workflow can be done non-visually.
 
-This guide stands on its own. It is not part of the Adventure Map, so it can be shared and downloaded by itself.
 
 ## Read it in order
 
