@@ -32,7 +32,7 @@ OpenSCAD is a good tool to draw precise shapes and show relationships among diff
 
 ### Graphics in this Guide
 
-We have a [folder of 2D Graphics in SVG format](svg/) (also included in the [OpenSCAD zip file](https://github.com/CATT-APH/TADA/raw/main/openscad/OpenSCAD.zip)) that are created in these activities, for readers who want tactile versions. For that reason we have not included any screenshots and have kept code samples as just indented plaintext for maximum accessibility. We note the .svg filename for each of the line graphics in this guide.
+We have a [folder of 2D Graphics in SVG format](svg/) that are created in these activities, for readers who want tactile versions. For that reason we have not included any screenshots and have kept code samples as just indented plaintext for maximum accessibility. We note the .svg filename for each of the line graphics in this guide.
 
 Rather than alt text, which in most cases will be redundant with the name of the simple 2D graphic, we have a short descriptive title (in italics) for each inline figure in this document and note the name of the corresponding svg for a tactile version.
 We assume that the reader is familiar with making tactile diagrams from svg files.
@@ -69,4 +69,4 @@ There are some efforts in the community (like [3D Make](https://github.com/tdeck
 
 ---
 
-**Next:** [Section A: Making 2D Shapes](section-a-making-2d-shapes.md) · **Back to:** [OpenSCAD home](README.md) · [Click here to download the OpenSCAD zip file](https://github.com/CATT-APH/TADA/raw/main/openscad/OpenSCAD.zip)
+**Next:** [Section A: Making 2D Shapes](section-a-making-2d-shapes.md) · **Back to:** [OpenSCAD home](README.md)

@@ -55,4 +55,4 @@ Existing SVG files can be imported into OpenSCAD, as described on the [OpenSCAD 
 
 ---
 
-**Previous:** [Section A: Making 2D Shapes](section-a-making-2d-shapes.md) · **Next:** [Activity A.2: Basic Shapes](a2-basic-shapes.md) · **Back to:** [OpenSCAD home](README.md) · [Click here to download the OpenSCAD zip file](https://github.com/CATT-APH/TADA/raw/main/openscad/OpenSCAD.zip)
+**Previous:** [Section A: Making 2D Shapes](section-a-making-2d-shapes.md) · **Next:** [Activity A.2: Basic Shapes](a2-basic-shapes.md) · **Back to:** [OpenSCAD home](README.md)

@@ -169,4 +169,4 @@ Programming of any sort is not easy. OpenSCAD is a little quirky relative to som
 
 ---
 
-**Previous:** [Activity B.2: Moving from 2D to 3D](b2-moving-from-2d-to-3d.md) · **Next:** [Section C: 3D Printable STEM Models](../dev/embeds/resources_page/3D_PRINTABLE_STEM_RESOURCES.md) · **Back to:** [OpenSCAD home](README.md) · [Click here to download the OpenSCAD zip file](https://github.com/CATT-APH/TADA/raw/main/openscad/OpenSCAD.zip)
+**Previous:** [Activity B.2: Moving from 2D to 3D](b2-moving-from-2d-to-3d.md) · **Next:** [Section C: 3D Printable STEM Models](../dev/embeds/resources_page/3D_PRINTABLE_STEM_RESOURCES.md) · **Back to:** [OpenSCAD home](README.md)
