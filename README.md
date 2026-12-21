@@ -59,6 +59,11 @@ We also acknowledge the expertise of many, many others who are artists, creators
 The Northwest Center for Assistive Technology Training (CATT-NW) is based at the Washington State School for the Blind (WSSB) and part of the national CATT program. CATT was founded in 2019 at the Alabama Institute for the Blind (AIDB) and powered via collaboration with the American Printing House for the Blind (APH).
 
 
+## License
+
+TADA! by the Northwest Center for Assistive Technology Training (CATT-NW) at the Washington State School for the Blind is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). You may share and adapt it for any purpose as long as you give credit to CATT-NW. The OpenSCAD guide is by Joan Horvath and Rich Cameron, Nonscriptum LLC, under the same license; see [its license](openscad/LICENSE.md).
+
+
 **Next:** [Foreword](02_FOREWORD.md)
 
 
