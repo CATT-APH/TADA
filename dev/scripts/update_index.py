@@ -8,8 +8,7 @@ The other folders (advanced, openscad, ...) are generated too, but grouped: each
 field becomes a heading, activities are auto-numbered inside their section
 ("Activity 1", or "Activity A.1" when `section_code: A` is set), and a file
 with `kind: page` is the section's intro page (the heading links to it and
-it is not numbered). Section C (the external STEM models guide) sits outside
-the markers and is still hand-written.
+it is not numbered).
 
 Only rewrites the text between these marker pairs — everything else in
 04_ADVENTURE_MAP.md, including "Coming Soon" placeholder lines placed

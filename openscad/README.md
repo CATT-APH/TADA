@@ -22,7 +22,7 @@ A free set of activity plans for blind and low-vision (BLV) students and their t
 6. [Activity B.1: Adding and Subtracting Objects](b1-adding-and-subtracting-objects.md)
 7. [Activity B.2: Moving from 2D to 3D](b2-moving-from-2d-to-3d.md)
 8. [Activity B.3: True 3D Models](b3-true-3d-models.md)
-9. [Section C: Guide to Published 3D Printable STEM Models](../dev/embeds/resources_page/3D_PRINTABLE_STEM_RESOURCES.md)
+9. [Section C: Guide to Published 3D Printable STEM Models](section-c-3d-printable-stem-resources.md)
 
 ## The SVG drawings
 

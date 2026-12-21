@@ -87,8 +87,6 @@ Iterate (repeatedly produce) digital designs, change shapes as desired, and prac
 
 OpenSCAD has its own home outside the Adventure Map: **[OpenSCAD: Creating 2D and 3D Tactile Math](../openscad/README.md)** (lessons, SVG drawings, and a zip download).
 
-### [Section C: Guide to Published 3D Printable STEM Models](../dev/embeds/resources_page/3D_PRINTABLE_STEM_RESOURCES.md)
-
 # Need help adding activities? Visit [Instructions](Instructions_to_add_an_activity.md)
 
 

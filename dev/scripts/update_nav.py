@@ -10,8 +10,8 @@ so it works for the advanced tier where the real reading sequence
 
 Optional per-file frontmatter overrides, for edges that don't point to
 another activity file in the same folder:
-    next_override_title: "Section C: Guide to Published 3D Printable STEM Models"
-    next_override_path: "../../../dev/embeds/resources_page/3D_PRINTABLE_STEM_RESOURCES.md"
+    next_override_title: "Some Page"
+    next_override_path: "../../some_page.md"
     prev_override_title: "..."
     prev_override_path: "..."
 
