@@ -6,8 +6,6 @@ nav_title: "True 3D Models"
 index_title: "True 3D Models"
 section_code: "B"
 section: "Programming in OpenSCAD — Section B"
-next_override_title: "Section C: 3D Printable STEM Models"
-next_override_path: "../dev/embeds/resources_page/3D_PRINTABLE_STEM_RESOURCES.md"
 ---
 # Activity B.3. True 3D models
 
@@ -169,4 +167,4 @@ Programming of any sort is not easy. OpenSCAD is a little quirky relative to som
 
 ---
 
-**Previous:** [Activity B.2: Moving from 2D to 3D](b2-moving-from-2d-to-3d.md) · **Next:** [Section C: 3D Printable STEM Models](../dev/embeds/resources_page/3D_PRINTABLE_STEM_RESOURCES.md) · **Back to:** [OpenSCAD home](README.md)
+**Previous:** [Activity B.2: Moving from 2D to 3D](b2-moving-from-2d-to-3d.md) · **Next:** [Section C: 3D Printable STEM Models](section-c-3d-printable-stem-resources.md) · **Back to:** [OpenSCAD home](README.md)

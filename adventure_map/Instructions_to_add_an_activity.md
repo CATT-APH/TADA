@@ -121,7 +121,6 @@ index_title: "Your Activity Name"
 Two things to know:
 
 - **A new section** (a new heading): give every file in it the same `section` text. If the section has an intro page, give that page `kind: page` and the same `section` text, and it will be the heading link and will not be numbered.
-- **Adding to the end of the last section:** the last activity (`9_advanced.md`) has `next_override_title` and `next_override_path` lines that point to Section C. Move those two lines to your new last activity so the chain still ends at Section C.
 
 The body of your file still starts with a `#` title that includes the label (for example `# Activity B.4. Your Activity Name`). Check that this label matches the one the Adventure Map list shows after the automation runs.
 

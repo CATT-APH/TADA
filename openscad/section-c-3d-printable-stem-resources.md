@@ -1,11 +1,16 @@
 ---
 title: "Section C: 3D Printable STEM Resources"
-description: Tactile Art & Design Adventures by the Center for Assistive Technology Training Northwest, WSSB
+description: "Tactile Art & Design Adventures by the Center for Assistive Technology Training Northwest, WSSB"
+order: 9
+nav_title: "Section C: 3D Printable STEM Models"
+kind: "page"
+section_code: "C"
+section: "Section C: 3D Printable STEM Resources"
 ---
 
 # Section C: 3D Printable STEM Resources
 
-[Download this activity](../../../pdf/dev/embeds/resources_page/3D_PRINTABLE_STEM_RESOURCES.pdf)
+[Download this activity](../pdf/openscad/section-c-3d-printable-stem-resources.pdf)
 
 We have developed roughly 100 math and science models, associated with five of our books. This section discusses where to find the models and the books that describe them. All of the models are written in OpenSCAD and as such are mostly able to be altered. Our books describe how to alter each model for different cases. The models were designed to be relatively easy to 3D print on a school 3D printer that might have seen better days. If a print is challenging for some reason we note that in the relevant book.
 
@@ -151,6 +156,4 @@ Finally, the nonprofit [See3D](https://www.see3d.org) is creating directories of
 
 ---
 
-*© 2025 Joan Horvath and Rich Cameron, Nonscriptum LLC. Released under a [Creative Commons CC-BY International 4.0 License](https://creativecommons.org/licenses/by/4.0/deed.en). You may freely share and adapt as long as you keep this notice and attribution to the authors. Supported by a grant from the Northwest Center for Assistive Technology Training (CATT-NW) at Washington State School for the Blind.*
-
-**Previous:** [Activity B.3: True 3D Models](../../../openscad/b3-true-3d-models.md) · **Next:** [Contact Us](../../../05_CONTACT_US.md) · **Back to:** [Resources](../../../03_RESOURCES.md)
+**Previous:** [Activity B.3: True 3D Models](b3-true-3d-models.md) · **Back to:** [OpenSCAD home](README.md)

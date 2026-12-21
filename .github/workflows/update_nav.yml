@@ -53,7 +53,7 @@ jobs:
 
             - Footer (Previous/Next) links rewritten for any activity file with an `order:` field.
             - Beginner, Intermediate and Advanced index entries in `04_ADVENTURE_MAP.md` regenerated inside the `AUTO-GENERATED` marker blocks.
-            - Advanced activities are numbered from their `section` / `section_code` fields; Section C is hand-written outside the markers.
+            - Advanced activities are numbered from their `section` / `section_code` fields.
 
             Review the diff before merging, as always.
           branch: auto/update-nav
