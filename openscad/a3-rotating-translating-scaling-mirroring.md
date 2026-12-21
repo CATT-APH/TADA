@@ -167,4 +167,4 @@ Have students act out a "rotation", "translation" or "mirroring" with physical o
 
 ---
 
-**Previous:** [Activity A.2: Basic Shapes](a2-basic-shapes.md) · **Next:** [Activity B.1: Adding & Subtracting](b1-adding-and-subtracting-objects.md) · **Back to:** [OpenSCAD home](README.md) · [Click here to download the OpenSCAD zip file](https://github.com/CATT-APH/TADA/raw/main/openscad/OpenSCAD.zip)
+**Previous:** [Activity A.2: Basic Shapes](a2-basic-shapes.md) · **Next:** [Activity B.1: Adding & Subtracting](b1-adding-and-subtracting-objects.md) · **Back to:** [OpenSCAD home](README.md)

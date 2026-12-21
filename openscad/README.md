@@ -5,9 +5,9 @@ description: Tactile Art & Design Adventures by the Center for Assistive Technol
 
 # Creating 2D and 3D Tactile Math with OpenSCAD
 
-**[Click here to download everything as a zip file](https://github.com/CATT-APH/TADA/raw/main/openscad/OpenSCAD.zip)** — all lessons, the PDF, and the SVG drawings in one folder. It rebuilds automatically whenever a lesson changes.
+**[Click here to download everything as a zip file](https://github.com/CATT-APH/TADA/raw/main/openscad/OpenSCAD.zip)** — all lessons, the PDF, and the SVG drawings in one folder.
 
-Also: [read the whole guide as one PDF](../pdf/openscad-bundle.pdf) · [browse the SVG drawings](svg/)
+Also: [read the whole guide as one PDF](../pdf/openscad-bundle.pdf)
 
 A free set of activity plans for blind and low-vision (BLV) students and their teachers, written by Joan Horvath and Rich Cameron of [Nonscriptum LLC](https://www.nonscriptum.com). Students write short text programs in the free, open-source program [OpenSCAD](https://openscad.org) to make accurate 2D drawings (for swell paper or embossing) and 3D models (for a 3D printer). The whole workflow can be done non-visually.
 
@@ -26,7 +26,7 @@ A free set of activity plans for blind and low-vision (BLV) students and their t
 
 ## The SVG drawings
 
-Every 2D drawing made in these activities is saved as a plain SVG file in the [`svg/`](svg/) folder, so you can download them and print them on swell paper or emboss them. Each file is named for the lesson example it comes from (for example `square25.svg` is the 25 mm square in Activity A.1). There are 25 files.
+Every 2D drawing made in these activities is saved as a plain SVG file in the [`svg/`](svg/) folder, so you can download them and print them on swell paper or emboss them. Each file is named after the example it comes from, so `square25.svg` is the 25 mm square from Activity A.1.
 
 ## Credits and license
 

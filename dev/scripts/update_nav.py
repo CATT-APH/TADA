@@ -34,16 +34,14 @@ DOWNLOAD_LINK = "[Download all TADA PDFs](../../../pdf/TADA-all-PDFs.zip)"
 BACK_LINK = "**Back to:** [Adventure Map](../../04_ADVENTURE_MAP.md)"
 
 # OpenSCAD lives at the top level (openscad/), outside the Adventure Map, so it has
-# its own folder, its own "Back to" link and its own zip download.
+# its own folder and its own "Back to" link. Its zip download is only on the
+# OpenSCAD home page (README.md), not repeated in every lesson footer.
 OPENSCAD_DIR = os.path.join(os.path.dirname(__file__), "..", "..", "openscad")
 OPENSCAD_BACK = "**Back to:** [OpenSCAD home](README.md)"
-# Direct download link: the repo path (OpenSCAD.zip) opens a GitHub page
-# with only a "View raw" button, which readers found confusing.
-OPENSCAD_DOWNLOAD = "[Click here to download the OpenSCAD zip file](https://github.com/CATT-APH/TADA/raw/main/openscad/OpenSCAD.zip)"
 
 # (folder, back link, download link) for every group of ordered pages.
 GROUPS = [(os.path.join(ROOT, t), BACK_LINK, DOWNLOAD_LINK) for t in TIERS]
-GROUPS.append((OPENSCAD_DIR, OPENSCAD_BACK, OPENSCAD_DOWNLOAD))
+GROUPS.append((OPENSCAD_DIR, OPENSCAD_BACK, None))
 
 FOOTER_DIVIDER = "\n---\n\n"
 
@@ -55,7 +53,8 @@ def build_footer(prev, nxt, back=BACK_LINK, download=DOWNLOAD_LINK):
     if nxt:
         parts.append(f"**Next:** [{nxt[0]}]({nxt[1]})")
     parts.append(back)
-    parts.append(download)
+    if download:
+        parts.append(download)
     return " · ".join(parts) + "\n"
 
 

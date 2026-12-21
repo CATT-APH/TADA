@@ -81,4 +81,4 @@ rotate_extrude(angle = 270) translate([25, 0, 0]) circle(20);
 
 ---
 
-**Previous:** [Activity B.1: Adding & Subtracting](b1-adding-and-subtracting-objects.md) · **Next:** [Activity B.3: True 3D Models](b3-true-3d-models.md) · **Back to:** [OpenSCAD home](README.md) · [Click here to download the OpenSCAD zip file](https://github.com/CATT-APH/TADA/raw/main/openscad/OpenSCAD.zip)
+**Previous:** [Activity B.1: Adding & Subtracting](b1-adding-and-subtracting-objects.md) · **Next:** [Activity B.3: True 3D Models](b3-true-3d-models.md) · **Back to:** [OpenSCAD home](README.md)
